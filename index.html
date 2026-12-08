@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javier Antonio Rodríguez Morales — Visión por computadora y desarrollo en Python</title>
+<meta name="description" content="Portafolio de Javier Antonio Rodríguez Morales, estudiante de Ingeniería en Sistemas Computacionales (ITESI) enfocado en visión por computadora y deep learning aplicado a imagen médica.">
+<meta name="theme-color" content="#020a1c">
+<link rel="preload" href="fuentes/CormorantGaramond-italica.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fuentes/fuentes.css">
+<link rel="stylesheet" href="styles.css">
+<script src="vendor/anime.min.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<!-- Capas de fondo: brillo, circuitos y partículas -->
+<div class="fondo" aria-hidden="true">
+  <div class="fondo__brillo"></div>
+  <svg class="fondo__circuitos" id="circuitos" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"></svg>
+  <div class="fondo__particulas" id="particulas"></div>
+</div>
+
+<header class="barra" id="barra">
+  <div class="contenedor barra__fila">
+    <a class="marca" href="#inicio">J<span>·</span>R<span>·</span>M</a>
+    <nav aria-label="Secciones">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#cv">Currículum</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- PANTALLA DE TÍTULO -->
+<section id="inicio" class="hero">
+  <div class="hero__botones">
+    <a class="hud-boton" href="https://github.com/JavierRodriguezzz" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+    </a>
+    <a class="hud-boton" href="https://www.linkedin.com/in/javier-antonio-rodriguez-morales-a0b320337" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg>
+    </a>
+  </div>
+
+  <div class="hero__titulo">
+    <p class="hud-etiqueta" data-intro>Ingeniería en Sistemas Computacionales · ITESI</p>
+    <h1 class="nombre" id="nombre">Javier Antonio<br>Rodríguez Morales</h1>
+    <p class="lema" id="lema">Visión por computadora y deep learning aplicado a imagen médica</p>
+  </div>
+
+  <div class="horizonte" id="horizonte" aria-hidden="true"><span></span></div>
+
+  <svg class="anillos" id="anillos" viewBox="0 0 400 400" aria-hidden="true">
+    <circle cx="200" cy="200" r="190" class="anillo anillo--fino"/>
+    <circle cx="200" cy="200" r="160" class="anillo anillo--guiones" data-giro="1"/>
+    <circle cx="200" cy="200" r="120" class="anillo anillo--arco" data-giro="-1"/>
+    <circle cx="200" cy="200" r="70" class="anillo anillo--guiones-cortos" data-giro="2"/>
+    <circle cx="200" cy="200" r="6" class="anillo-nucleo"/>
+  </svg>
+
+  <ul class="datos" aria-label="Datos clave">
+    <li data-intro><span class="datos__etq">Egreso</span><strong>Dic. 2027</strong></li>
+    <li data-intro><span class="datos__etq">Promedio</span><strong data-contar="90" data-sufijo="+">90+</strong></li>
+    <li data-intro><span class="datos__etq">Investigación</span><strong>Delfín · CIMAT</strong></li>
+  </ul>
+
+  <nav class="menu" aria-label="Menú principal">
+    <a href="#proyectos" data-menu>Proyectos</a>
+    <a href="#cv" data-menu>Currículum</a>
+    <a href="cv/CV_Javier_Rodriguez_Morales.pdf" download data-menu>Descargar CV</a>
+    <a href="#contacto" data-menu>Contacto</a>
+  </nav>
+
+  <p class="hero__pie" data-intro>© 2026 Javier Antonio Rodríguez Morales · Irapuato, Guanajuato</p>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos" class="seccion">
+  <div class="contenedor">
+    <div class="placa" data-revelar>
+      <h2>Proyectos</h2>
+      <span class="placa__destello"></span>
+    </div>
+
+    <article class="opcion" data-revelar>
+      <span class="opcion__fantasma opcion__fantasma--izq">ARCHIVO 01</span>
+      <span class="opcion__fantasma opcion__fantasma--der">ACCEDER</span>
+      <span class="opcion__barrido" aria-hidden="true"></span>
+      <p class="opcion__tipo">Investigación · Programa Delfín · Verano 2026</p>
+      <h3>Visión artificial para el análisis de ultrasonido en el monitoreo del embarazo</h3>
+      <p>En colaboración con CIMAT, la Secretaría de Salud de Guanajuato y TecNM-Cenidet, bajo la asesoría del Dr. Juan Pablo Serrano Rubio.
+      Desarrollé el proyecto de forma individual.</p>
+      <ul>
+        <li>Pipeline de deep learning en PyTorch: YOLOv11 localiza la región cervical y U-Net segmenta sus estructuras.</li>
+        <li>Entrenamiento con datos escasos usando segmentation_models_pytorch y aumento de datos con albumentations.</li>
+        <li>Aplicación web en Flask con autenticación, lectura de imágenes DICOM y carga de modelos bajo demanda.</li>
+        <li>Presentado en el III Congreso de Veranos Científicos ITESI 2026, con reconocimiento del TecNM.</li>
+      </ul>
+      <p class="etiquetas"><span>Python</span><span>PyTorch</span><span>YOLOv11</span><span>U-Net</span><span>Flask</span><span>DICOM</span></p>
+      <a class="enlace" href="https://github.com/JavierRodriguezzz/software-cvr-" target="_blank" rel="noopener">Ver código en GitHub →</a>
+    </article>
+
+    <article class="opcion" data-revelar>
+      <span class="opcion__fantasma opcion__fantasma--izq">ARCHIVO 02</span>
+      <span class="opcion__fantasma opcion__fantasma--der">ACCEDER</span>
+      <span class="opcion__barrido" aria-hidden="true"></span>
+      <p class="opcion__tipo">Proyecto académico · Programación Web · Equipo de 3 · 2026</p>
+      <h3>UmaRacing Online</h3>
+      <p>Un videojuego de carreras para dos jugadores que llevamos al navegador y rodeamos de una plataforma web con cuentas, tienda y panel de administración.
+      Me encargué de la API, el frontend y la versión web del juego.</p>
+      <ul>
+        <li>API REST en FastAPI con autenticación JWT, roles de administrador y jugador, y reglas de negocio para tienda, pagos de prueba, apuestas y gachapón.</li>
+        <li>El juego original de pygame corre en el navegador con pygbag (WebAssembly) y registra partidas, monedas y logros a través de la API.</li>
+        <li>Portal del jugador y panel de administración en HTML, CSS y JavaScript, con reportes y gráficas en Chart.js.</li>
+      </ul>
+      <p class="etiquetas"><span>FastAPI</span><span>JWT</span><span>JavaScript</span><span>Chart.js</span><span>pygbag</span></p>
+      <span class="enlace enlace--pendiente">Repositorio próximamente</span>
+    </article>
+  </div>
+</section>
+
+<!-- CURRÍCULUM -->
+<section id="cv" class="seccion">
+  <div class="contenedor">
+    <div class="placa placa--con-accion" data-revelar>
+      <div>
+        <h2>Currículum</h2>
+        <span class="placa__destello"></span>
+      </div>
+      <a class="boton" href="cv/CV_Javier_Rodriguez_Morales.pdf" download>Descargar PDF</a>
+    </div>
+
+    <div class="ventana" data-revelar>
+      <div class="cv__bloque">
+        <h3>Perfil</h3>
+        <p>Estudiante de Ingeniería en Sistemas Computacionales enfocado en visión por computadora y deep learning aplicado a imagen médica.
+        Desarrollé de forma individual un sistema que detecta y segmenta estructuras cervicales en ultrasonido obstétrico con YOLOv11 y U-Net,
+        reconocido en un congreso de investigación del TecNM. Tengo experiencia construyendo APIs y aplicaciones web en Python (Flask, FastAPI).
+        Busco prácticas profesionales, residencia o un puesto junior en inteligencia artificial.</p>
+      </div>
+
+      <div class="cv__bloque">
+        <h3>Educación</h3>
+        <div class="cv__entrada">
+          <div class="cv__fila"><strong>Ingeniería en Sistemas Computacionales</strong><span>Egreso esperado: dic. 2027</span></div>
+          <p>Instituto Tecnológico Superior de Irapuato (ITESI), Tecnológico Nacional de México · Promedio general superior a 90/100</p>
+        </div>
+      </div>
+
+      <div class="cv__bloque">
+        <h3>Investigación</h3>
+        <div class="cv__entrada">
+          <div class="cv__fila"><strong>Estudiante investigador — Programa Delfín, Veranos de Investigación ITESI</strong><span>Verano 2026</span></div>
+          <p>Proyecto con CIMAT, Secretaría de Salud de Guanajuato y TecNM-Cenidet. Detalle en <a href="#proyectos">Proyectos</a>.</p>
+        </div>
+        <div class="cv__entrada">
+          <div class="cv__fila"><strong>Participante — XIX Taller de Solución de Problemas, CIMAT (40 h)</strong><span>Ene. 2026</span></div>
+          <p>Trabajo colaborativo para resolver problemas reales de los sectores público, privado y social.</p>
+        </div>
+        <div class="cv__entrada">
+          <div class="cv__fila"><strong>Asistente — Jornadas de Vinculación, CIMAT</strong><span>Nov. 2025</span></div>
+        </div>
+      </div>
+
+      <div class="cv__bloque">
+        <h3>Experiencia laboral</h3>
+        <div class="cv__entrada">
+          <div class="cv__fila"><strong>Staff técnico — COCTAYL Live Band</strong><span>Jun. 2026 – actual</span></div>
+          <ul>
+            <li>Montaje y configuración de escenario, audio y sistemas inalámbricos (micrófonos y monitoreo) en más de 25 presentaciones en vivo.</li>
+            <li>Apoyo al ingeniero de audio e iluminación, incluida la programación de luces.</li>
+          </ul>
+        </div>
+        <div class="cv__entrada">
+          <div class="cv__fila"><strong>Cocinero — Pizzas La Más Crujiente</strong><span>2022 – 2026</span></div>
+          <ul>
+            <li>Caja y cobro, control de inventario de insumos y apertura y cierre del local.</li>
+            <li>Capacitación de personal de nuevo ingreso. Este empleo financió mis estudios universitarios.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv__bloque">
+        <h3>Reconocimientos</h3>
+        <div class="cv__entrada">
+          <div class="cv__fila"><strong>Reconocimiento por presentación de proyecto — TecNM, a través del ITESI</strong><span>Jul. 2026</span></div>
+          <p>III Congreso de Estudiantes Participantes en Programas de Veranos Científicos ITESI 2026.</p>
+        </div>
+      </div>
+
+      <div class="cv__bloque">
+        <h3>Certificaciones y cursos</h3>
+        <ul class="cv__lista">
+          <li><span>Conceptos básicos de redes — Cisco Networking Academy</span><span>May. 2026</span></li>
+          <li><span>SanaMente LibreMente (16 h) — SEP, Secretaría de Salud y CONASAMA</span><span>Abr. 2026</span></li>
+          <li><span>Introducción a Cisco Packet Tracer — Cisco Networking Academy</span><span>Ene. 2026</span></li>
+          <li><span>Administrador de bases de datos relacionales (114 h, calif. 8.75) — Fundación Carlos Slim</span><span>Dic. 2025</span></li>
+          <li><span>Google: Inteligencia Artificial y productividad — Santander Open Academy</span><span>Nov. 2024</span></li>
+          <li><span>IA Generativa (contenido de MIT Professional Education) — Santander Open Academy</span><span>Nov. 2024</span></li>
+          <li><span>Modelo Talento Emprendedor — Cursos MOOC TecNM</span><span>Nov. 2023</span></li>
+        </ul>
+      </div>
+
+      <div class="cv__bloque">
+        <h3>Habilidades técnicas</h3>
+        <dl class="habilidades">
+          <dt>Inteligencia artificial</dt><dd>Deep learning, visión por computadora, detección de objetos (YOLOv11), segmentación (U-Net), K-Means, imágenes DICOM</dd>
+          <dt>Programación</dt><dd>Python, PyTorch, segmentation_models_pytorch, albumentations, Flask, FastAPI, JavaScript, HTML, CSS</dd>
+          <dt>Datos y sistemas</dt><dd>Bases de datos relacionales (modelo E-R, normalización), Git, Linux (Ubuntu), fundamentos de redes</dd>
+          <dt>Idiomas</dt><dd>Español nativo · Inglés básico (TOEIC Bridge, abril 2026)</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="seccion">
+  <div class="contenedor">
+    <div class="placa" data-revelar>
+      <h2>Contacto</h2>
+      <span class="placa__destello"></span>
+    </div>
+    <div class="ventana ventana--dialogo" data-revelar>
+      <p class="dialogo">“¿Tienes una vacante de prácticas, residencia o un puesto junior en inteligencia artificial? Escríbeme.”</p>
+      <ul class="contacto__lista">
+        <li><span>Correo</span><a href="mailto:javier.rodriguez1019@hotmail.com">javier.rodriguez1019@hotmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/javier-antonio-rodriguez-morales-a0b320337" target="_blank" rel="noopener">javier-antonio-rodriguez-morales</a></li>
+        <li><span>GitHub</span><a href="https://github.com/JavierRodriguezzz" target="_blank" rel="noopener">JavierRodriguezzz</a></li>
+        <li><span>Ubicación</span>Irapuato, Guanajuato, México</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <p>© 2026 Javier Antonio Rodríguez Morales</p>
+</footer>
+
+</body>
+</html>
